@@ -1,0 +1,117 @@
+/* =============================================
+   DESIGN TOKENS — FINANCASPRO
+   ============================================= */
+
+:root {
+  /* === Brand Colors === */
+  --color-primary: #4a90d9;
+  --color-primary-dark: #2e6fbb;
+  --color-primary-light: #7bb8f0;
+  --color-primary-subtle: #ebf4fd;
+
+  /* === Semantic Colors === */
+  --color-income: #27ae60;
+  --color-income-light: #d5f5e3;
+  --color-expense: #e74c3c;
+  --color-expense-light: #fdedec;
+  --color-transfer: #8e44ad;
+  --color-transfer-light: #f5eef8;
+  --color-warning: #f39c12;
+  --color-warning-light: #fef9e7;
+  --color-danger: #c0392b;
+  --color-danger-light: #fdedec;
+  --color-success: #1e8449;
+
+  /* === Neutral Palette (Light) === */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --bg-overlay: rgba(15, 23, 42, 0.5);
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #94a3b8;
+  --text-inverse: #ffffff;
+
+  --border-color: #e2e8f0;
+  --border-focus: #4a90d9;
+
+  /* === Sidebar === */
+  --sidebar-bg: #0f172a;
+  --sidebar-text: #cbd5e1;
+  --sidebar-text-active: #ffffff;
+  --sidebar-item-active: #1e293b;
+  --sidebar-hover: rgba(255, 255, 255, 0.07);
+  --sidebar-width: 240px;
+
+  /* === Spacing === */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* === Border Radius === */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* === Shadows === */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.12), 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.18);
+
+  /* === Typography === */
+  --font-family:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 22px;
+  --font-size-3xl: 28px;
+  --font-size-4xl: 36px;
+
+  /* === Transitions === */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* === Z-Index === */
+  --z-sidebar: 100;
+  --z-fab: 200;
+  --z-toast: 300;
+  --z-modal: 400;
+}
+
+/* === DARK THEME === */
+[data-theme="dark"] {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #152033;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-tertiary: #64748b;
+  --text-inverse: #0f172a;
+
+  --border-color: #334155;
+  --border-focus: #7bb8f0;
+
+  --sidebar-bg: #020817;
+  --sidebar-item-active: #0f172a;
+
+  --color-primary-subtle: #162032;
+  --color-income-light: #0d2e1c;
+  --color-expense-light: #2e0d0d;
+  --color-warning-light: #2e2000;
+}
